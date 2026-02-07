@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Al-Hisab (الحساب)",
+  "description": "An integrated smart platform for productivity, study, business, and innovation with a minimal black and white design powered by AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
